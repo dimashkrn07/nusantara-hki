@@ -7,25 +7,25 @@ class PortalDummyData
     public static function profile(): array
     {
         return [
-            'unit_name' => 'Pusat Inovasi dan HKI',
-            'institution' => 'Politeknik Negeri Banjarmasin (Poliban)',
-            'address' => 'Jl. Brigjen H. Hasan Basri, Komp. Kampus Poliban, Kayutangi, Banjarmasin 70123, Kalimantan Selatan',
-            'email' => 'hki@poliban.ac.id',
-            'phone' => '(0511) 3305052',
-            'hours' => 'Senin – Jumat, 08.00 – 16.00 WITA',
+            'unit_name' => 'Pusat Inovasi & HKI Nusantara',
+            'institution' => 'Pusat Inovasi & HKI Nusantara',
+            'address' => 'Jl. Cakrawala Inovasi No. 17, Kawasan Riset Nusantara 70123',
+            'email' => 'hki@nusantara-hki.test',
+            'phone' => '(021) 555-0177',
+            'hours' => 'Senin – Jumat, 08.00 – 16.00 WIB',
             'leader_name' => 'Dr. H. Muhammad Ridwan, M.T.',
-            'leader_title' => 'Kepala Pusat Inovasi dan HKI Poliban',
-            'welcome_short' => 'Politeknik Negeri Banjarmasin berkomitmen menjembatani hasil riset terapan dosen dan mahasiswa agar terlindungi secara hukum melalui skema Kekayaan Intelektual serta siap dihilirisasi bersama mitra industri dan UMKM Kalimantan Selatan.',
-            'welcome_leader' => 'Sebagai pusat layanan inovasi kampus, kami mendampingi dosen dan mahasiswa sejak penelusuran kebaruan, penyusunan dokumen, hingga pendaftaran HKI ke DJKI. Kami mengundang pelaku UMKM dan mitra industri untuk bersama-sama menghilirisasi karya vokasi Banua agar memberi manfaat nyata bagi masyarakat.',
+            'leader_title' => 'Kepala Pusat Inovasi & HKI Nusantara',
+            'welcome_short' => 'Pusat Inovasi & HKI Nusantara berkomitmen menjembatani hasil riset terapan dosen dan mahasiswa agar terlindungi secara hukum melalui skema Kekayaan Intelektual serta siap dihilirisasi bersama mitra industri dan UMKM Nusantara.',
+            'welcome_leader' => 'Sebagai pusat layanan inovasi kampus, kami mendampingi dosen dan mahasiswa sejak penelusuran kebaruan, penyusunan dokumen, hingga pendaftaran HKI ke DJKI. Kami mengundang pelaku UMKM dan mitra industri untuk bersama-sama menghilirisasi karya inovatif Nusantara agar memberi manfaat nyata bagi masyarakat.',
             'welcome_full' => [
                 'Assalamu’alaikum warahmatullahi wabarakatuh, salam sejahtera bagi kita semua.',
-                'Selamat datang di Portal Resmi Pusat Inovasi dan Hak Kekayaan Intelektual (HKI) Politeknik Negeri Banjarmasin. Sebagai perguruan tinggi vokasi unggulan di Kalimantan Selatan, Poliban tidak hanya menghasilkan lulusan terampil, tetapi juga melahirkan beragam inovasi terapan yang menjawab tantangan riil di bidang energi, lingkungan lahan basah, pertanian, konstruksi, dan transformasi digital.',
-                'Portal ini hadir untuk memastikan seluruh luaran penelitian terdokumentasi secara transparan, mulai dari tahap draf, pengajuan, terdaftar, hingga memperoleh sertifikat granted dari Direktorat Jenderal Kekayaan Intelektual (DJKI). Kami mengundang sivitas akademika, pelaku UMKM, serta mitra industri untuk bersinergi mendorong hilirisasi karya vokasi Banua.',
+                'Selamat datang di Portal Resmi Pusat Inovasi & HKI Nusantara. Sebagai lembaga pengembangan inovasi terapan unggulan, Nusantara tidak hanya menghasilkan lulusan terampil, tetapi juga melahirkan beragam inovasi terapan yang menjawab tantangan riil di bidang energi, lingkungan lahan basah, pertanian, konstruksi, dan transformasi digital.',
+                'Portal ini hadir untuk memastikan seluruh luaran penelitian terdokumentasi secara transparan, mulai dari tahap draf, pengajuan, terdaftar, hingga memperoleh sertifikat granted dari Direktorat Jenderal Kekayaan Intelektual (DJKI). Kami mengundang sivitas akademika, pelaku UMKM, serta mitra industri untuk bersinergi mendorong hilirisasi karya inovatif Nusantara.',
             ],
-            'vision' => 'Menjadi pusat unggulan pengembangan inovasi terapan dan pengelolaan Kekayaan Intelektual vokasi yang berdaya saing nasional serta berdampak nyata bagi industri dan masyarakat Kalimantan Selatan pada tahun 2030.',
+            'vision' => 'Menjadi pusat unggulan pengembangan inovasi terapan dan pengelolaan Kekayaan Intelektual vokasi yang berdaya saing nasional serta berdampak nyata bagi industri dan masyarakat Nusantara pada tahun 2030.',
             'missions' => [
                 'Menyelenggarakan layanan pendampingan, penelusuran, dan pendaftaran HKI yang cepat, transparan, dan terstandar bagi dosen serta mahasiswa.',
-                'Meningkatkan kualitas dan kuantitas luaran riset terapan berbasis potensi lokal lahan basah, energi terbarukan, dan UMKM Banua.',
+                'Meningkatkan kualitas dan kuantitas luaran riset terapan berbasis potensi lokal lahan basah, energi terbarukan, dan UMKM Lokal.',
                 'Memperkuat ekosistem inkubasi dan kemitraan hilirisasi inovasi bersama dunia usaha, dunia industri, dan pemerintah daerah.',
                 'Membangun basis data katalog inovasi digital yang terbuka, akurat, dan mudah diakses oleh publik maupun mitra strategis.',
             ],
@@ -43,7 +43,7 @@ class PortalDummyData
                 [
                     'title' => 'Hilirisasi & Kemitraan Industri',
                     'icon' => 'handshake',
-                    'description' => 'Menghubungkan purwarupa unggulan Poliban dengan mitra industri, UMKM, dan instansi daerah melalui lisensi serta pameran inovasi.',
+                    'description' => 'Menghubungkan purwarupa unggulan Nusantara dengan mitra industri, UMKM, dan instansi daerah melalui lisensi serta pameran inovasi.',
                 ],
             ],
             'service_flow' => [
@@ -70,7 +70,7 @@ class PortalDummyData
                 [
                     'step' => '05',
                     'title' => 'Sertifikat Granted',
-                    'description' => 'Penerbitan sertifikat perlindungan hukum dan publikasi di katalog inovasi Poliban.',
+                    'description' => 'Penerbitan sertifikat perlindungan hukum dan publikasi di katalog inovasi Nusantara.',
                 ],
             ],
         ];
@@ -156,7 +156,7 @@ class PortalDummyData
                 'name' => 'Ruang Inkubasi Bisnis & Hilirisasi',
                 'slug' => 'ruang-inkubasi-bisnis-hilirisasi',
                 'category' => 'Inkubator Inovasi',
-                'location' => 'Gedung Kewirausahaan Poliban',
+                'location' => 'Gedung Kewirausahaan Nusantara',
                 'description' => 'Area kolaborasi bagi tim dosen, mahasiswa, dan startup binaan untuk uji pasar produk, business matching, dan pitching mitra industri.',
                 'image_path' => null,
             ],
@@ -196,13 +196,13 @@ class PortalDummyData
             [
                 'id' => 1,
                 'author_name' => 'Admin Pusat Inovasi',
-                'title' => 'Poliban Gelar Klinik Penyusunan Spesifikasi Paten bagi Dosen Peneliti',
-                'slug' => 'poliban-gelar-klinik-spesifikasi-paten-dosen',
+                'title' => 'Nusantara Gelar Klinik Penyusunan Spesifikasi Paten bagi Dosen Peneliti',
+                'slug' => 'nusantara-gelar-klinik-spesifikasi-paten-dosen',
                 'excerpt' => 'Sebanyak 40 dosen peneliti dari enam jurusan mengikuti pendampingan teknis penulisan klaim dan gambar teknik paten bersama konsultan HKI bersertifikat.',
                 'body' => [
-                    'Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin menyelenggarakan Klinik Penyusunan Spesifikasi Paten sebagai upaya mempercepat jumlah invensi yang siap didaftarkan ke DJKI pada tahun 2027.',
+                    'Pusat Inovasi & HKI Nusantara menyelenggarakan Klinik Penyusunan Spesifikasi Paten sebagai upaya mempercepat jumlah invensi yang siap didaftarkan ke DJKI pada tahun 2027.',
                     'Dalam kegiatan yang berlangsung selama dua hari ini, peserta dibimbing langsung menyusun bagian latar belakang invensi, ringkasan, uraian singkat gambar, hingga perumusan klaim mandiri dan klaim turunan yang kuat secara hukum.',
-                    'Kepala Pusat Inovasi dan HKI Poliban menyampaikan bahwa pendampingan intensif ini diharapkan mampu menekan angka revisi substantif sekaligus meningkatkan peluang persetujuan status granted.',
+                    'Kepala Pusat Inovasi & HKI Nusantara menyampaikan bahwa pendampingan intensif ini diharapkan mampu menekan angka revisi substantif sekaligus meningkatkan peluang persetujuan status granted.',
                 ],
                 'thumbnail_path' => null,
                 'status' => 'published',
@@ -210,14 +210,14 @@ class PortalDummyData
             ],
             [
                 'id' => 2,
-                'author_name' => 'Tim Humas Poliban',
-                'title' => '12 Purwarupa Mahasiswa Poliban Tembus Pameran Inovasi Vokasi Nasional',
-                'slug' => '12-purwarupa-mahasiswa-poliban-pameran-nasional',
+                'author_name' => 'Tim Humas Nusantara',
+                'title' => '12 Purwarupa Mahasiswa Nusantara Tembus Pameran Inovasi Vokasi Nasional',
+                'slug' => '12-purwarupa-mahasiswa-nusantara-pameran-nasional',
                 'excerpt' => 'Karya unggulan mulai dari alat pemantau air tambak berbasis IoT surya hingga mesin pengolah hasil pertanian lokal dipamerkan di hadapan mitra industri.',
                 'body' => [
-                    'Sebanyak dua belas purwarupa hasil proyek akhir dan riset kolaboratif mahasiswa Poliban berhasil lolos seleksi kurasi untuk tampil pada ajang Pameran Inovasi Vokasi Nasional 2026.',
-                    'Mayoritas karya yang ditampilkan telah mengantongi nomor pendaftaran hak cipta atau paten sederhana melalui fasilitasi Sentra HKI Poliban, sehingga siap didemonstrasikan secara aman kepada investor.',
-                    'Partisipasi ini sekaligus memperkuat rekam jejak Poliban dalam melahirkan teknologi tepat guna yang aplikatif bagi masyarakat dan pelaku UMKM di Kalimantan Selatan.',
+                    'Sebanyak dua belas purwarupa hasil proyek akhir dan riset kolaboratif mahasiswa Nusantara berhasil lolos seleksi kurasi untuk tampil pada ajang Pameran Inovasi Vokasi Nasional 2026.',
+                    'Mayoritas karya yang ditampilkan telah mengantongi nomor pendaftaran hak cipta atau paten sederhana melalui fasilitasi Sentra HKI Nusantara, sehingga siap didemonstrasikan secara aman kepada investor.',
+                    'Partisipasi ini sekaligus memperkuat rekam jejak Nusantara dalam melahirkan teknologi tepat guna yang aplikatif bagi masyarakat dan pelaku UMKM di Nusantara.',
                 ],
                 'thumbnail_path' => null,
                 'status' => 'published',
@@ -226,13 +226,13 @@ class PortalDummyData
             [
                 'id' => 3,
                 'author_name' => 'Admin Pusat Inovasi',
-                'title' => 'Kolaborasi Poliban dan UMKM Banua Hasilkan 8 Sertifikat Merek Dagang',
-                'slug' => 'kolaborasi-poliban-umkm-banua-sertifikat-merek',
+                'title' => 'Kolaborasi Nusantara dan UMKM Lokal Hasilkan 8 Sertifikat Merek Dagang',
+                'slug' => 'kolaborasi-nusantara-umkm-lokal-sertifikat-merek',
                 'excerpt' => 'Program pendampingan pengemasan dan identitas merek bagi UMKM binaan sukses memperoleh perlindungan merek terdaftar sepanjang semester ganjil.',
                 'body' => [
-                    'Melalui program pengabdian masyarakat terpadu, tim dosen dan mahasiswa Poliban mendampingi pelaku UMKM kuliner, kerajinan sasirangan, dan olahan kopi lokal untuk memperkuat identitas visual serta legalitas merek.',
+                    'Melalui program pengabdian masyarakat terpadu, tim dosen dan mahasiswa Nusantara mendampingi pelaku UMKM kuliner, kerajinan sasirangan, dan olahan kopi lokal untuk memperkuat identitas visual serta legalitas merek.',
                     'Delapan merek usaha telah dinyatakan terdaftar dan mendapatkan penguatan desain kemasan yang lebih modern guna memperluas jangkauan pemasaran digital.',
-                    'Pusat Inovasi dan HKI membuka ruang kolaborasi serupa untuk periode berikutnya dengan prioritas pada usaha rintisan binaan mahasiswa.',
+                    'Pusat Inovasi & HKI Nusantara membuka ruang kolaborasi serupa untuk periode berikutnya dengan prioritas pada usaha rintisan binaan mahasiswa.',
                 ],
                 'thumbnail_path' => null,
                 'status' => 'published',
@@ -246,7 +246,7 @@ class PortalDummyData
                 'excerpt' => 'Peserta dilatih memanfaatkan pangkalan data paten nasional dan internasional sebelum memulai penyusunan proposal penelitian terapan.',
                 'body' => [
                     'Tahap penelusuran kebaruan atau prior art search merupakan fondasi penting dalam pengajuan paten agar inovasi memiliki nilai kebaruan yang teruji dibandingkan teknologi sebelumnya.',
-                    'Sentra HKI Poliban mengadakan workshop praktis menggunakan kata kunci teknis dan klasifikasi IPC agar tim peneliti mampu memetakan peluang invensi sejak dini.',
+                    'Sentra HKI Nusantara mengadakan workshop praktis menggunakan kata kunci teknis dan klasifikasi IPC agar tim peneliti mampu memetakan peluang invensi sejak dini.',
                 ],
                 'thumbnail_path' => null,
                 'status' => 'published',
@@ -255,11 +255,11 @@ class PortalDummyData
             [
                 'id' => 5,
                 'author_name' => 'Admin Pusat Inovasi',
-                'title' => 'Paten Alat Ukur Tanah Gambut Poliban Resmi Meraih Status Granted',
+                'title' => 'Paten Alat Ukur Tanah Gambut Nusantara Resmi Meraih Status Granted',
                 'slug' => 'paten-alat-ukur-tanah-gambut-resmi-granted',
                 'excerpt' => 'Inovasi instrumentasi portabel karya tim Teknik Elektro dan Teknik Sipil resmi memperoleh sertifikat perlindungan paten sederhana dari DJKI.',
                 'body' => [
-                    'Alat ukur kelembapan dan pH tanah lahan gambut portabel karya sivitas akademika Poliban resmi mengantongi sertifikat paten sederhana setelah melewati tahap pemeriksaan substantif.',
+                    'Alat ukur kelembapan dan pH tanah lahan gambut portabel karya sivitas akademika Nusantara resmi mengantongi sertifikat paten sederhana setelah melewati tahap pemeriksaan substantif.',
                     'Perangkat ini membantu kelompok tani memantau kondisi lahan secara cepat tanpa harus membawa sampel ke laboratorium pusat.',
                 ],
                 'thumbnail_path' => null,
@@ -268,7 +268,7 @@ class PortalDummyData
             ],
             [
                 'id' => 6,
-                'author_name' => 'Tim Humas Poliban',
+                'author_name' => 'Tim Humas Nusantara',
                 'title' => 'Sosialisasi Perlindungan Hak Cipta Perangkat Lunak Tugas Akhir',
                 'slug' => 'sosialisasi-hak-cipta-perangkat-lunak-tugas-akhir',
                 'excerpt' => 'Mahasiswa tingkat akhir Jurusan Teknik Elektro mendapatkan panduan pencatatan program komputer dan buku panduan aplikasi ke Sentra HKI.',
@@ -291,7 +291,7 @@ class PortalDummyData
                 'title' => 'Pembukaan Hibah Insentif Pendaftaran Paten & Hak Cipta Gelombang I',
                 'slug' => 'pembukaan-hibah-insentif-pendaftaran-hki-gelombang-1',
                 'body' => [
-                    'Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin membuka pendaftaran program Hibah Insentif Pendaftaran HKI Gelombang I Tahun 2027 bagi seluruh dosen dan tim peneliti mahasiswa.',
+                    'Pusat Inovasi & HKI Nusantara membuka pendaftaran program Hibah Insentif Pendaftaran HKI Gelombang I Tahun 2027 bagi seluruh dosen dan tim peneliti mahasiswa.',
                     'Skema insentif mencakup pembiayaan penuh pendaftaran paten sederhana, paten biasa, desain industri, serta pencatatan hak cipta yang telah lolos verifikasi kebaruan Sentra HKI.',
                     'Batas akhir pengumpulan draf berkas adalah 31 Januari 2027 pukul 16.00 WITA di Gedung Pusat Inovasi Lt. 2 atau melalui koordinasi admin jurusan masing-masing.',
                 ],
@@ -316,7 +316,7 @@ class PortalDummyData
                 'title' => 'Pembaruan Panduan Pengisian Formulir Penelusuran Paten Sederhana',
                 'slug' => 'pembaruan-panduan-formulir-penelusuran-paten-sederhana',
                 'body' => [
-                    'Versi terbaru panduan penulisan dokumen deskripsi dan formulir penelusuran paten sederhana tahun 2027 telah tersedia di Sentra HKI Poliban.',
+                    'Versi terbaru panduan penulisan dokumen deskripsi dan formulir penelusuran paten sederhana tahun 2027 telah tersedia di Sentra HKI Nusantara.',
                     'Pembaruan mencakup format daftar kata kunci penelusuran, standar penulisan klaim, serta templat surat pernyataan kepemilikan invensi bersama.',
                 ],
                 'published_at' => '2026-12-08',
@@ -325,11 +325,11 @@ class PortalDummyData
             ],
             [
                 'id' => 4,
-                'title' => 'Panggilan Kurasi Produk Inovasi untuk Katalog Tahunan Poliban 2027',
+                'title' => 'Panggilan Kurasi Produk Inovasi untuk Katalog Tahunan Nusantara 2027',
                 'slug' => 'kurasi-produk-inovasi-katalog-tahunan-2027',
                 'body' => [
-                    'Seluruh jurusan diharapkan mengusulkan maksimal 5 karya unggulan berstatus terdaftar atau granted untuk dimuat pada Katalog Inovasi Tahunan Poliban edisi cetak dan digital.',
-                    'Karya terpilih akan diprioritaskan untuk mengikuti pameran kemitraan industri tingkat regional Kalimantan.',
+                    'Seluruh jurusan diharapkan mengusulkan maksimal 5 karya unggulan berstatus terdaftar atau granted untuk dimuat pada Katalog Inovasi Tahunan Nusantara edisi cetak dan digital.',
+                    'Karya terpilih akan diprioritaskan untuk mengikuti pameran kemitraan industri tingkat regional Nusantara.',
                 ],
                 'published_at' => '2026-11-29',
                 'expires_at' => '2027-02-15',
@@ -366,7 +366,7 @@ class PortalDummyData
                 'year' => 2025,
                 'summary' => 'Perangkat sensor pintar tenaga surya untuk memantau pH, salinitas, suhu, dan oksigen terlarut tambak secara waktu nyata.',
                 'description' => [
-                    'background' => 'Petambak di wilayah pesisir Kalimantan Selatan kerap mengalami kerugian panen akibat perubahan mendadak kadar oksigen terlarut dan pH air yang tidak terpantau secara berkala. Pengukuran manual memerlukan tenaga tambahan dan rentan terlambat mengantisipasi penurunan kualitas air.',
+                    'background' => 'Petambak di wilayah pesisir Nusantara kerap mengalami kerugian panen akibat perubahan mendadak kadar oksigen terlarut dan pH air yang tidak terpantau secara berkala. Pengukuran manual memerlukan tenaga tambahan dan rentan terlambat mengantisipasi penurunan kualitas air.',
                     'advantages' => 'Sistem menggabungkan panel surya kompak, modul sensor industri tahan korosi, serta pengiriman peringatan dini otomatis ke aplikasi ponsel. Konsumsi daya rendah memungkinkan perangkat beroperasi mandiri selama musim hujan.',
                     'industry_potential' => 'Sangat potensial diterapkan oleh koperasi petambak udang dan ikan bandeng, dinas perikanan daerah, serta mitra manufaktur perangkat IoT pertanian-perikanan nasional.',
                 ],
@@ -388,7 +388,7 @@ class PortalDummyData
                 'year' => 2025,
                 'summary' => 'Bata beton interlocking yang memanfaatkan cacahan limbah plastik daerah aliran sungai sebagai substitusi agregat halus bernilai tambah.',
                 'description' => [
-                    'background' => 'Tingginya timbulan sampah plastik di kawasan tepian sungai Banjarmasin mendorong perlunya solusi daur ulang bernilai ekonomi sekaligus fungsional untuk infrastruktur lokal.',
+                    'background' => 'Tingginya timbulan sampah plastik di kawasan tepian sungai Nusantara mendorong perlunya solusi daur ulang bernilai ekonomi sekaligus fungsional untuk infrastruktur lokal.',
                     'advantages' => 'Profil pengunci interlocking mempercepat pemasangan di lahan lunak, memiliki ketahanan serapan air lebih rendah, dan memenuhi standar mutu kuat tekan untuk jalan lingkungan maupun area parkir.',
                     'industry_potential' => 'Cocok diproduksi bersama bank sampah daerah, BUMDes, dan kontraktor proyek penataan kawasan pemukiman ramah lingkungan.',
                 ],
@@ -430,7 +430,7 @@ class PortalDummyData
                 'registration_number' => 'EC00202451209',
                 'ip_status' => 'granted',
                 'year' => 2024,
-                'summary' => 'Platform peta interaktif berbasis web yang menampilkan rute wisata susur sungai Banjarmasin terintegrasi direktori UMKM kuliner dan kerajinan.',
+                'summary' => 'Platform peta interaktif berbasis web yang menampilkan rute wisata susur sungai Nusantara terintegrasi direktori UMKM kuliner dan kerajinan.',
                 'description' => [
                     'background' => 'Wisatawan sering kesulitan menemukan lokasi dermaga, jadwal transportasi sungai, serta sentra UMKM lokal secara terpadu dalam satu aplikasi.',
                     'advantages' => 'Menyajikan pemetaan spasial ringan ramah jaringan seluler, filter kategori lokasi, informasi jam operasional, serta tautan rute navigasi langsung.',
@@ -454,7 +454,7 @@ class PortalDummyData
                 'year' => 2025,
                 'summary' => 'Bahan bakar briket ramah lingkungan berbahan limbah sekam padi dan tempurung kelapa lokal dengan durasi nyala panjang dan asap minimal.',
                 'description' => [
-                    'background' => 'Limbah sekam padi dari penggilingan gabah di Kalimantan Selatan sangat melimpah namun belum dimanfaatkan optimal sebagai energi alternatif bernilai jual.',
+                    'background' => 'Limbah sekam padi dari penggilingan gabah di Nusantara sangat melimpah namun belum dimanfaatkan optimal sebagai energi alternatif bernilai jual.',
                     'advantages' => 'Memiliki nilai kalor stabil, kadar abu lebih rendah, tidak mudah hancur saat distribusi, serta menggunakan perekat alami yang aman.',
                     'industry_potential' => 'Siap dipasarkan ke sektor kuliner panggangan, industri kecil pengeringan hasil pertanian, dan program desa mandiri energi.',
                 ],
@@ -566,7 +566,7 @@ class PortalDummyData
                 'description' => [
                     'background' => 'Konstruksi di iklim tropis lembap membutuhkan material dinding ringan yang tetap sejuk serta memanfaatkan serat alami lokal.',
                     'advantages' => 'Bobot lebih ringan dibandingkan bata konvensional, membantu insulasi panas ruangan, dan mengurangi ketergantungan pada pasir sungai.',
-                    'industry_potential' => 'Berpotensi diadopsi produsen panel pracetak dan proyek bangunan hemat energi di Kalimantan.',
+                    'industry_potential' => 'Berpotensi diadopsi produsen panel pracetak dan proyek bangunan hemat energi di Nusantara.',
                 ],
                 'image_path' => null,
                 'is_featured' => false,

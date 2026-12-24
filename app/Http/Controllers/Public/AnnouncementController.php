@@ -3,29 +3,21 @@
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
-use App\Support\PortalDummyData;
+use App\Models\Announcement;
 use Illuminate\Http\Request;
-use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\View\View;
 
 class AnnouncementController extends Controller
 {
     public function index(Request $request): View
     {
-        $all = PortalDummyData::announcements();
-        $perPage = 5;
-        $currentPage = max(1, (int) $request->query('page', 1));
-
-        $announcements = new LengthAwarePaginator(
-            array_slice($all, ($currentPage - 1) * $perPage, $perPage),
-            count($all),
-            $perPage,
-            $currentPage,
-            [
-                'path' => $request->url(),
-                'query' => $request->query(),
-            ]
-        );
+        $announcements = Announcement::query()
+            ->with('user')
+            ->orderByDesc('published_at')
+            ->orderByDesc('id')
+            ->paginate(5)
+            ->withQueryString()
+            ->through(fn (Announcement $announcement) => $announcement->toPublicArray());
 
         return view('pages.announcements.index', [
             'announcements' => $announcements,
@@ -34,14 +26,13 @@ class AnnouncementController extends Controller
 
     public function show(string $slug): View
     {
-        $announcement = collect(PortalDummyData::announcements())->first(
-            fn (array $item) => $item['slug'] === $slug
-        );
-
-        abort_if(! $announcement, 404);
+        $announcement = Announcement::query()
+            ->with('user')
+            ->where('slug', $slug)
+            ->firstOrFail();
 
         return view('pages.announcements.show', [
-            'announcement' => $announcement,
+            'announcement' => $announcement->toPublicArray(),
         ]);
     }
 }

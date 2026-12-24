@@ -1,5 +1,7 @@
 # PRD — Portal Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin (Poliban)
 
+> **Catatan pembaruan (24 Desember 2026):** Nama institusi pada aplikasi telah diperbarui dari "Poliban" menjadi nama institusi fiktif "Pusat Inovasi & HKI Nusantara"; desain di folder `design/` dan nama repo tetap dipertahankan sebagai riwayat proyek.
+
 ## 1. Identitas Proyek
 - **Nama Proyek:** Portal Pusat Inovasi dan HKI Poliban
 - **Nomor Project / Absen:** 28

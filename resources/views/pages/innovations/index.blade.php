@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Katalog Inovasi & Status HKI — Pusat Inovasi & HKI Poliban')
-@section('meta_description', 'Jelajahi katalog inovasi terapan Politeknik Negeri Banjarmasin beserta status perlindungan Kekayaan Intelektual: granted, terdaftar, diajukan, draft, dan ditolak.')
+@section('title', 'Katalog Inovasi & Status HKI — Pusat Inovasi & HKI Nusantara')
+@section('meta_description', 'Jelajahi katalog inovasi terapan Pusat Inovasi & HKI Nusantara beserta status perlindungan Kekayaan Intelektual: granted, terdaftar, diajukan, draft, dan ditolak.')
 
 @section('content')
     <x-page-header
         title="Katalog Inovasi dan Status HKI"
-        subtitle="Telusuri karya inovasi terapan sivitas akademika Poliban beserta jenis perlindungan dan status pendaftaran Kekayaan Intelektualnya."
+        subtitle="Telusuri karya inovasi terapan sivitas akademika Nusantara beserta jenis perlindungan dan status pendaftaran Kekayaan Intelektualnya."
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Inovasi & HKI'],

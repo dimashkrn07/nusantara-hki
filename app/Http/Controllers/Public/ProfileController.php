@@ -3,7 +3,10 @@
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
-use App\Support\PortalDummyData;
+use App\Models\Facility;
+use App\Models\Innovation;
+use App\Models\PortalProfile;
+use App\Models\StudyProgram;
 use Illuminate\View\View;
 
 class ProfileController extends Controller
@@ -11,10 +14,10 @@ class ProfileController extends Controller
     public function index(): View
     {
         return view('pages.profile', [
-            'profile' => PortalDummyData::profile(),
-            'studyProgramCount' => count(PortalDummyData::studyPrograms()),
-            'facilityCount' => count(PortalDummyData::facilities()),
-            'stats' => PortalDummyData::innovationStats(),
+            'profile' => PortalProfile::currentArray(),
+            'studyProgramCount' => StudyProgram::query()->count(),
+            'facilityCount' => Facility::query()->count(),
+            'stats' => Innovation::publicStats(),
         ]);
     }
 }

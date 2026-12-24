@@ -28,7 +28,7 @@
                 </span>
                 <span class="flex flex-col leading-tight min-w-0">
                     <span class="font-display text-sm font-bold text-deep-navy truncate">Pusat Inovasi &amp; HKI</span>
-                    <span class="text-[11px] font-medium text-ink-muted truncate">Politeknik Negeri Banjarmasin</span>
+                    <span class="text-[11px] font-medium text-ink-muted truncate">Nusantara</span>
                 </span>
             </a>
 

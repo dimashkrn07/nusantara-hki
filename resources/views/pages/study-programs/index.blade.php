@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Program Studi — Pusat Inovasi & HKI Poliban')
-@section('meta_description', 'Daftar jurusan dan program studi Politeknik Negeri Banjarmasin yang berkontribusi menghasilkan inovasi terapan dan perlindungan HKI.')
+@section('title', 'Program Studi — Pusat Inovasi & HKI Nusantara')
+@section('meta_description', 'Daftar jurusan dan program studi Pusat Inovasi & HKI Nusantara yang berkontribusi menghasilkan inovasi terapan dan perlindungan HKI.')
 
 @section('content')
     <x-page-header
         title="Program Studi Kontributor"
-        subtitle="Jurusan dan program studi di Politeknik Negeri Banjarmasin yang aktif menghasilkan karya inovasi terapan serta luaran berpotensi Kekayaan Intelektual."
+        subtitle="Jurusan dan program studi di Pusat Inovasi & HKI Nusantara yang aktif menghasilkan karya inovasi terapan serta luaran berpotensi Kekayaan Intelektual."
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Program Studi'],
@@ -16,7 +16,7 @@
     <section class="py-8 lg:py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <p class="mb-6 text-sm text-ink-muted">
-                Terdapat <span class="font-semibold text-deep-navy tabular-nums">{{ count($programs) }}</span> program studi kontributor pada katalog inovasi Poliban.
+                Terdapat <span class="font-semibold text-deep-navy tabular-nums">{{ count($programs) }}</span> program studi kontributor pada katalog inovasi Nusantara.
             </p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

@@ -1,5 +1,5 @@
 @php
-    $profile = \App\Support\PortalDummyData::profile();
+    $profile = \App\Models\PortalProfile::currentArray();
 @endphp
 
 <footer class="bg-deep-navy text-slate-200 mt-16">
@@ -15,7 +15,7 @@
                         </svg>
                     </span>
                     <div>
-                        <p class="font-display text-base font-bold text-white">{{ $profile['unit_name'] }} Poliban</p>
+                        <p class="font-display text-base font-bold text-white">{{ $profile['unit_name'] }}</p>
                         <p class="text-xs text-slate-300">{{ $profile['institution'] }}</p>
                     </div>
                 </div>
@@ -65,7 +65,7 @@
         </div>
 
         <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 text-xs text-slate-400">
-            <p>&copy; 2026 Pusat Inovasi dan HKI &mdash; Politeknik Negeri Banjarmasin.</p>
+            <p>&copy; 2026 Pusat Inovasi & HKI Nusantara.</p>
             <p>Portal Akademik &amp; Katalog Kekayaan Intelektual Vokasi.</p>
         </div>
     </div>

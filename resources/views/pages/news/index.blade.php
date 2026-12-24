@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Berita Terbaru — Pusat Inovasi & HKI Poliban')
-@section('meta_description', 'Kabar terbaru seputar inovasi terapan, perlindungan Kekayaan Intelektual, dan kegiatan Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin.')
+@section('title', 'Berita Terbaru — Pusat Inovasi & HKI Nusantara')
+@section('meta_description', 'Kabar terbaru seputar inovasi terapan, perlindungan Kekayaan Intelektual, dan kegiatan Pusat Inovasi & HKI Nusantara.')
 
 @section('content')
     <x-page-header
         title="Berita Terbaru"
-        subtitle="Ikuti kabar terkini seputar penelitian terapan, pendampingan HKI, dan kolaborasi industri Pusat Inovasi dan HKI Poliban."
+        subtitle="Ikuti kabar terkini seputar penelitian terapan, pendampingan HKI, dan kolaborasi industri Pusat Inovasi & HKI Nusantara."
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Berita'],

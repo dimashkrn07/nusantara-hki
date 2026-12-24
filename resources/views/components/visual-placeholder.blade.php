@@ -13,13 +13,16 @@
         'portrait' => 'from-deep-navy via-royal-blue to-[#1e4f8a] text-amber-200',
         default => 'from-deep-navy via-royal-blue to-[#1d4e89] text-slate-100',
     };
+
+    $hasImage = $imagePath && \App\Support\UploadStorage::exists($imagePath);
+    $imageUrl = $hasImage ? \App\Support\UploadStorage::url($imagePath) : null;
 @endphp
 
 <div {{ $attributes->merge([
     'class' => "relative w-full {$aspect} overflow-hidden bg-gradient-to-br {$theme} flex items-center justify-center",
 ]) }}>
-    @if ($imagePath)
-        <img src="{{ \Illuminate\Support\Facades\Storage::url($imagePath) }}" alt="{{ $alt }}" loading="lazy" class="h-full w-full object-cover">
+    @if ($hasImage && $imageUrl)
+        <img src="{{ $imageUrl }}" alt="{{ $alt }}" loading="lazy" class="h-full w-full object-cover">
     @else
         <div class="absolute inset-0 opacity-15" aria-hidden="true">
             <svg class="h-full w-full" viewBox="0 0 240 150" preserveAspectRatio="xMidYMid slice" fill="none">

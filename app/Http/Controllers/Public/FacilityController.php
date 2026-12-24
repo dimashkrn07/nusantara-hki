@@ -3,7 +3,7 @@
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
-use App\Support\PortalDummyData;
+use App\Models\Facility;
 use Illuminate\View\View;
 
 class FacilityController extends Controller
@@ -11,7 +11,7 @@ class FacilityController extends Controller
     public function index(): View
     {
         return view('pages.facilities.index', [
-            'facilities' => PortalDummyData::facilities(),
+            'facilities' => Facility::query()->orderBy('id')->get(),
         ]);
     }
 }

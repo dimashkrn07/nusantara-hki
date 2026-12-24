@@ -31,7 +31,7 @@
         <a href="{{ route('news.show', $article['slug']) }}" class="block">
             <x-visual-placeholder
                 variant="news"
-                label="Berita Poliban"
+                label="Berita Nusantara"
                 :image-path="$article['thumbnail_path'] ?? null"
                 :alt="$article['title']"
                 aspect="aspect-[16/9]"

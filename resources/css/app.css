@@ -5,7 +5,7 @@
 @source '../views/**/*.blade.php';
 
 @theme {
-    /* Palet Institusi Poliban */
+    /* Palet Institusi Nusantara */
     --color-deep-navy: #0B2545;
     --color-royal-blue: #134074;
     --color-accent-amber: #D97706;
@@ -68,6 +68,32 @@
 
 [x-cloak] {
     display: none !important;
+}
+
+@layer components {
+    .form-label {
+        @apply block mb-1.5 font-display text-xs font-semibold text-deep-navy;
+    }
+
+    .form-input {
+        @apply w-full min-h-11 rounded-lg border border-border-subtle bg-surface px-3 py-2 text-sm text-ink placeholder:text-ink-subtle focus:outline-none focus:ring-2 focus:ring-royal-blue focus:border-royal-blue;
+    }
+
+    .btn-primary {
+        @apply inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2.5 rounded-lg bg-deep-navy text-white hover:bg-royal-blue font-display text-sm font-semibold transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue focus-visible:ring-offset-2;
+    }
+
+    .btn-secondary {
+        @apply inline-flex items-center justify-center gap-2 min-h-11 px-4 py-2.5 rounded-lg bg-surface border border-border-subtle text-deep-navy hover:bg-surface-muted font-display text-sm font-semibold transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal-blue;
+    }
+
+    .btn-danger {
+        @apply inline-flex items-center justify-center gap-2 min-h-10 px-3 py-2 rounded-lg bg-status-ditolak-bg text-status-ditolak-text hover:bg-red-200 font-display text-sm font-semibold transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-status-ditolak-text;
+    }
+
+    .admin-card {
+        @apply bg-surface border border-border-subtle rounded-xl shadow-sm;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {

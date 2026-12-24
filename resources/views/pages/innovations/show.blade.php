@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $innovation['title'].' — Pusat Inovasi & HKI Poliban')
+@section('title', $innovation['title'].' — Pusat Inovasi & HKI Nusantara')
 @section('meta_description', \Illuminate\Support\Str::limit($innovation['summary'], 150))
 
 @section('content')
@@ -67,26 +67,32 @@
 
                     {{-- Deskripsi Terstruktur --}}
                     <div class="mt-8 space-y-5">
-                        <article class="bg-surface border border-border-subtle rounded-xl p-5 sm:p-6 shadow-sm">
-                            <h2 class="font-display text-lg font-bold text-deep-navy">Latar Belakang &amp; Permasalahan</h2>
-                            <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
-                                {{ $innovation['description']['background'] ?? '' }}
-                            </p>
-                        </article>
+                        @if (! empty($innovation['description']['background']))
+                            <article class="bg-surface border border-border-subtle rounded-xl p-5 sm:p-6 shadow-sm">
+                                <h2 class="font-display text-lg font-bold text-deep-navy">Latar Belakang &amp; Permasalahan</h2>
+                                <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
+                                    {{ $innovation['description']['background'] }}
+                                </p>
+                            </article>
+                        @endif
 
-                        <article class="bg-surface border border-border-subtle rounded-xl p-5 sm:p-6 shadow-sm">
-                            <h2 class="font-display text-lg font-bold text-deep-navy">Keunggulan Teknologi</h2>
-                            <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
-                                {{ $innovation['description']['advantages'] ?? '' }}
-                            </p>
-                        </article>
+                        @if (! empty($innovation['description']['advantages']))
+                            <article class="bg-surface border border-border-subtle rounded-xl p-5 sm:p-6 shadow-sm">
+                                <h2 class="font-display text-lg font-bold text-deep-navy">Keunggulan Teknologi</h2>
+                                <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
+                                    {{ $innovation['description']['advantages'] }}
+                                </p>
+                            </article>
+                        @endif
 
-                        <article class="bg-surface border border-border-subtle rounded-xl p-5 sm:p-6 shadow-sm">
-                            <h2 class="font-display text-lg font-bold text-deep-navy">Potensi Penerapan Industri</h2>
-                            <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
-                                {{ $innovation['description']['industry_potential'] ?? '' }}
-                            </p>
-                        </article>
+                        @if (! empty($innovation['description']['industry_potential']))
+                            <article class="bg-surface border border-border-subtle rounded-xl p-5 sm:p-6 shadow-sm">
+                                <h2 class="font-display text-lg font-bold text-deep-navy">Potensi Penerapan Industri</h2>
+                                <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
+                                    {{ $innovation['description']['industry_potential'] }}
+                                </p>
+                            </article>
+                        @endif
                     </div>
                 </div>
 

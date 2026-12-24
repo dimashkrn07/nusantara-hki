@@ -3,37 +3,30 @@
 namespace App\Http\Controllers\Public;
 
 use App\Http\Controllers\Controller;
-use App\Support\PortalDummyData;
+use App\Models\News;
 use Illuminate\Http\Request;
-use Illuminate\Pagination\LengthAwarePaginator;
 use Illuminate\View\View;
 
 class NewsController extends Controller
 {
     public function index(Request $request): View
     {
-        $all = array_values(array_filter(
-            PortalDummyData::news(),
-            fn (array $item) => $item['status'] === 'published'
-        ));
-
         $search = trim((string) $request->query('q', ''));
-        $filtered = $search === ''
-            ? $all
-            : array_values(array_filter($all, fn (array $item) => str_contains(mb_strtolower($item['title'].' '.$item['excerpt']), mb_strtolower($search))));
 
-        $perPage = 6;
-        $currentPage = max(1, (int) $request->query('page', 1));
-        $news = new LengthAwarePaginator(
-            array_slice($filtered, ($currentPage - 1) * $perPage, $perPage),
-            count($filtered),
-            $perPage,
-            $currentPage,
-            [
-                'path' => $request->url(),
-                'query' => $request->query(),
-            ]
-        );
+        $news = News::query()
+            ->published()
+            ->with('user')
+            ->when($search !== '', function ($query) use ($search) {
+                $query->where(function ($inner) use ($search) {
+                    $inner->where('title', 'like', '%'.$search.'%')
+                        ->orWhere('excerpt', 'like', '%'.$search.'%');
+                });
+            })
+            ->orderByDesc('published_at')
+            ->orderByDesc('id')
+            ->paginate(6)
+            ->withQueryString()
+            ->through(fn (News $article) => $article->toPublicArray());
 
         return view('pages.news.index', [
             'newsList' => $news,
@@ -43,20 +36,25 @@ class NewsController extends Controller
 
     public function show(string $slug): View
     {
-        $article = collect(PortalDummyData::news())->first(
-            fn (array $item) => $item['slug'] === $slug && $item['status'] === 'published'
-        );
+        $article = News::query()
+            ->published()
+            ->with('user')
+            ->where('slug', $slug)
+            ->firstOrFail();
 
-        abort_if(! $article, 404);
-
-        $latest = collect(PortalDummyData::news())
-            ->filter(fn (array $item) => $item['slug'] !== $slug && $item['status'] === 'published')
+        $latest = News::query()
+            ->published()
+            ->with('user')
+            ->where('id', '!=', $article->id)
+            ->orderByDesc('published_at')
+            ->orderByDesc('id')
             ->take(3)
-            ->values()
+            ->get()
+            ->map(fn (News $item) => $item->toPublicArray())
             ->all();
 
         return view('pages.news.show', [
-            'article' => $article,
+            'article' => $article->toPublicArray(),
             'latestNews' => $latest,
         ]);
     }

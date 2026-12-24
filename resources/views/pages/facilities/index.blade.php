@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Fasilitas — Pusat Inovasi & HKI Poliban')
-@section('meta_description', 'Fasilitas pendukung inovasi dan layanan Kekayaan Intelektual di Politeknik Negeri Banjarmasin, mulai dari Sentra HKI hingga laboratorium riset dan inkubator bisnis.')
+@section('title', 'Fasilitas — Pusat Inovasi & HKI Nusantara')
+@section('meta_description', 'Fasilitas pendukung inovasi dan layanan Kekayaan Intelektual di Pusat Inovasi & HKI Nusantara, mulai dari Sentra HKI hingga laboratorium riset dan inkubator bisnis.')
 
 @section('content')
     <x-page-header
         title="Fasilitas Pendukung Inovasi & HKI"
-        subtitle="Sarana dan prasarana yang tersedia di Politeknik Negeri Banjarmasin untuk mendukung penelitian terapan, pendampingan HKI, purwarupa, dan hilirisasi."
+        subtitle="Sarana dan prasarana yang tersedia di Pusat Inovasi & HKI Nusantara untuk mendukung penelitian terapan, pendampingan HKI, purwarupa, dan hilirisasi."
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Fasilitas'],

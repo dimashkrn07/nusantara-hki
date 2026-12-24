@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Beranda — Pusat Inovasi & HKI Poliban')
+@section('title', 'Beranda — Pusat Inovasi & HKI Nusantara')
 
 @section('content')
     {{-- Hero --}}
@@ -17,10 +17,10 @@
             <div class="max-w-3xl">
                 <p class="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 font-display text-xs font-semibold tracking-wide text-amber-200">
                     <span class="h-1.5 w-1.5 rounded-full bg-amber-300" aria-hidden="true"></span>
-                    Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin
+                    Pusat Inovasi & HKI Nusantara
                 </p>
                 <h1 class="mt-5 font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
-                    Mendorong Inovasi Terapan dan Perlindungan HKI Poliban
+                    Mendorong Inovasi Terapan dan Perlindungan HKI Nusantara
                 </h1>
                 <p class="mt-5 text-sm sm:text-base lg:text-lg text-slate-200 leading-relaxed max-w-2xl">
                     {{ $profile['welcome_short'] }}
@@ -102,7 +102,7 @@
                     <p class="font-display text-xs font-semibold uppercase tracking-wider text-accent-amber">Katalog Pilihan</p>
                     <h2 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-deep-navy">Inovasi Unggulan</h2>
                     <p class="mt-2 text-sm text-ink-muted max-w-2xl">
-                        Karya riset terapan unggulan sivitas akademika Poliban yang telah melalui pendampingan Sentra HKI.
+                        Karya riset terapan unggulan sivitas akademika Nusantara yang telah melalui pendampingan Sentra HKI.
                     </p>
                 </div>
                 <a

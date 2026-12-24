@@ -1,5 +1,7 @@
 # AGENTS.md — Panduan Kerja Agen AI
 
+> **Catatan pembaruan (24 Desember 2026):** Nama institusi pada aplikasi telah diperbarui dari "Poliban" menjadi nama institusi fiktif "Pusat Inovasi & HKI Nusantara"; desain di folder `design/` dan nama repo tetap dipertahankan sebagai riwayat proyek.
+
 ## Konteks Proyek
 Aplikasi ini adalah **Portal Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin (Poliban)** untuk UAS Praktik Web (Project 28).
 Dokumen acuan utama berada di:

@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Pengumuman — Pusat Inovasi & HKI Poliban')
-@section('meta_description', 'Daftar pengumuman resmi Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin seputar hibah HKI, jadwal konsultasi, dan layanan pendaftaran.')
+@section('title', 'Pengumuman — Pusat Inovasi & HKI Nusantara')
+@section('meta_description', 'Daftar pengumuman resmi Pusat Inovasi & HKI Nusantara seputar hibah HKI, jadwal konsultasi, dan layanan pendaftaran.')
 
 @section('content')
     <x-page-header
         title="Pengumuman"
-        subtitle="Informasi resmi terkini mengenai layanan HKI, jadwal konsultasi, hibah insentif pendaftaran, dan kegiatan Pusat Inovasi dan HKI Poliban."
+        subtitle="Informasi resmi terkini mengenai layanan HKI, jadwal konsultasi, hibah insentif pendaftaran, dan kegiatan Pusat Inovasi & HKI Nusantara."
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Pengumuman'],
@@ -40,7 +40,7 @@
             @else
                 <x-empty-state
                     title="Belum ada pengumuman"
-                    message="Pengumuman resmi dari Pusat Inovasi dan HKI Poliban akan ditampilkan di halaman ini."
+                    message="Pengumuman resmi dari Pusat Inovasi & HKI Nusantara akan ditampilkan di halaman ini."
                 />
             @endif
         </div>

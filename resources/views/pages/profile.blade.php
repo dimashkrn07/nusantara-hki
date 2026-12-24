@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Profil & Layanan HKI — Pusat Inovasi & HKI Poliban')
-@section('meta_description', 'Profil, visi-misi, tugas pokok, dan alur layanan pengajuan Kekayaan Intelektual di Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin.')
+@section('title', 'Profil & Layanan HKI — Pusat Inovasi & HKI Nusantara')
+@section('meta_description', 'Profil, visi-misi, tugas pokok, dan alur layanan pengajuan Kekayaan Intelektual di Pusat Inovasi & HKI Nusantara.')
 
 @section('content')
     <x-page-header
-        title="Profil & Layanan HKI Poliban"
-        subtitle="Mengenal struktur kelembagaan, visi-misi, tugas pokok, serta alur layanan pendampingan Kekayaan Intelektual bagi sivitas akademika Politeknik Negeri Banjarmasin."
+        title="Profil & Layanan HKI Nusantara"
+        subtitle="Mengenal struktur kelembagaan, visi-misi, tugas pokok, serta alur layanan pendampingan Kekayaan Intelektual bagi sivitas akademika Pusat Inovasi & HKI Nusantara."
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Profil & Layanan HKI'],
@@ -108,7 +108,7 @@
                 <p class="font-display text-xs font-semibold uppercase tracking-wider text-accent-amber">Fungsi Layanan</p>
                 <h2 class="mt-1 font-display text-2xl sm:text-3xl font-bold text-deep-navy">Tugas Pokok &amp; Fungsi</h2>
                 <p class="mt-2 text-sm text-ink-muted leading-relaxed">
-                    Tiga fungsi utama Pusat Inovasi dan HKI Poliban dalam mendampingi luaran riset hingga siap dilindungi dan dihilirisasi.
+                    Tiga fungsi utama Pusat Inovasi & HKI Nusantara dalam mendampingi luaran riset hingga siap dilindungi dan dihilirisasi.
                 </p>
             </div>
 
@@ -186,7 +186,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-surface border border-border-subtle rounded-xl shadow-sm p-6 sm:p-8">
                 <h2 class="font-display text-xl font-bold text-deep-navy">Tautan Terkait</h2>
-                <p class="mt-1.5 text-sm text-ink-muted">Telusuri program studi kontributor, fasilitas pendukung, dan katalog inovasi Poliban.</p>
+                <p class="mt-1.5 text-sm text-ink-muted">Telusuri program studi kontributor, fasilitas pendukung, dan katalog inovasi Nusantara.</p>
                 <div class="mt-5 grid grid-cols-1 sm:grid-cols-3 gap-4">
                     <a href="{{ route('study-programs.index') }}" class="group flex items-center justify-between gap-3 rounded-lg border border-border-subtle bg-canvas px-4 py-3.5 hover:border-royal-blue/50 transition-colors">
                         <span class="font-display text-sm font-semibold text-deep-navy group-hover:text-royal-blue">Program Studi</span>

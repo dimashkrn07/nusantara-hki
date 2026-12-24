@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', $article['title'].' — Pusat Inovasi & HKI Poliban')
+@section('title', $article['title'].' — Pusat Inovasi & HKI Nusantara')
 @section('meta_description', \Illuminate\Support\Str::limit($article['excerpt'], 150))
 
 @section('content')
     <x-page-header
         :title="$article['title']"
-        subtitle="Berita Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin"
+        subtitle="Berita Pusat Inovasi & HKI Nusantara"
         :breadcrumbs="[
             ['label' => 'Beranda', 'url' => route('home')],
             ['label' => 'Berita', 'url' => route('news.index')],
@@ -20,7 +20,7 @@
                 <div class="rounded-xl overflow-hidden border border-border-subtle shadow-sm">
                     <x-visual-placeholder
                         variant="news"
-                        label="Berita Poliban"
+                        label="Berita Nusantara"
                         :image-path="$article['thumbnail_path'] ?? null"
                         :alt="$article['title']"
                         aspect="aspect-[16/9]"

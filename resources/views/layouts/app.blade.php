@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="@yield('meta_description', 'Portal Resmi Pusat Inovasi dan HKI Politeknik Negeri Banjarmasin (Poliban) — katalog inovasi terapan dan status perlindungan Kekayaan Intelektual.')">
-    <title>@yield('title', 'Pusat Inovasi & HKI Poliban')</title>
+    <meta name="description" content="@yield('meta_description', 'Portal Resmi Pusat Inovasi & HKI Nusantara - katalog inovasi terapan dan status perlindungan Kekayaan Intelektual.')">
+    <title>@yield('title', 'Pusat Inovasi & HKI Nusantara')</title>
 
     @fonts
 

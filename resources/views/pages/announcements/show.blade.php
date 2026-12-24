@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $announcement['title'].' — Pusat Inovasi & HKI Poliban')
+@section('title', $announcement['title'].' — Pusat Inovasi & HKI Nusantara')
 @section('meta_description', \Illuminate\Support\Str::limit(implode(' ', $announcement['body']), 150))
 
 @section('content')
