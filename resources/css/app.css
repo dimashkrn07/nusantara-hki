@@ -2,8 +2,81 @@
 
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    /* Palet Institusi Poliban */
+    --color-deep-navy: #0B2545;
+    --color-royal-blue: #134074;
+    --color-accent-amber: #D97706;
+    --color-accent-amber-hover: #B45309;
+    --color-accent-amber-soft: #FEF3C7;
+    --color-on-accent-amber-soft: #92400E;
+
+    /* Permukaan & Netral (Light Mode Portal Publik) */
+    --color-canvas: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F1F5F9;
+    --color-border-subtle: #E2E8F0;
+    --color-border-strong: #CBD5E1;
+    --color-ink: #0F172A;
+    --color-ink-muted: #475569;
+    --color-ink-subtle: #64748B;
+
+    /* Warna Semantik Status HKI (Kanonik Stitch) */
+    --color-status-granted-bg: #DCFCE7;
+    --color-status-granted-text: #166534;
+    --color-status-terdaftar-bg: #DBEAFE;
+    --color-status-terdaftar-text: #1E40AF;
+    --color-status-diajukan-bg: #FEF3C7;
+    --color-status-diajukan-text: #92400E;
+    --color-status-draft-bg: #F1F5F9;
+    --color-status-draft-text: #475569;
+    --color-status-ditolak-bg: #FEE2E2;
+    --color-status-ditolak-text: #991B1B;
+
+    /* Tipografi */
+    --font-display: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'Be Vietnam Pro', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Fragment Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 12px;
+}
+
+@layer base {
+    html {
+        overflow-x: clip;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-canvas);
+        color: var(--color-ink);
+        font-family: var(--font-sans);
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+        font-family: var(--font-display);
+    }
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
 }
