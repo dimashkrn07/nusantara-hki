@@ -1,0 +1,490 @@
+﻿{
+    "name":  "Pusat Inovasi \u0026 HKI Poliban",
+    "description":  "Pusat Inovasi \u0026 HKI Poliban is an institutional vocational higher-education web portal for Politeknik Negeri Banjarmasin. The aesthetic is **Corporate / Modern** — trustworthy, structured, and authoritative, balancing deep academic navy with crisp white surfaces and warm amber accents for key calls to action. Every screen prioritizes scannable hierarchy, clear intellectual property (HKI) status communication, and responsive clarity across desktop (1366px) and mobile (360px) viewports.",
+    "tokens":  {
+                   "surface":  {
+                                   "dark":  {
+                                                "onSurface":  "#CBD5E1",
+                                                "foreground":  "#F1F5F9",
+                                                "outline":  "#334155",
+                                                "background":  "#111827",
+                                                "surface":  "#1E293B"
+                                            },
+                                   "light":  {
+                                                 "foreground":  "#0F172A",
+                                                 "background":  "#FFFFFF",
+                                                 "surface":  "#F1F5F9",
+                                                 "outline":  "#E2E8F0",
+                                                 "onSurface":  "#475569"
+                                             }
+                               },
+                   "radius":  [
+                                  {
+                                      "name":  "DEFAULT",
+                                      "id":  "DEFAULT",
+                                      "value":  "8px"
+                                  },
+                                  {
+                                      "id":  "full",
+                                      "name":  "full",
+                                      "value":  "9999px"
+                                  },
+                                  {
+                                      "value":  "12px",
+                                      "id":  "lg",
+                                      "name":  "lg"
+                                  },
+                                  {
+                                      "value":  "8px",
+                                      "name":  "md",
+                                      "id":  "md"
+                                  },
+                                  {
+                                      "name":  "sm",
+                                      "id":  "sm",
+                                      "value":  "4px"
+                                  },
+                                  {
+                                      "value":  "12px",
+                                      "name":  "xl",
+                                      "id":  "xl"
+                                  }
+                              ],
+                   "spacing":  [
+                                   {
+                                       "name":  "gutter-lg",
+                                       "id":  "gutter-lg",
+                                       "value":  "24px"
+                                   },
+                                   {
+                                       "name":  "gutter-md",
+                                       "id":  "gutter-md",
+                                       "value":  "16px"
+                                   },
+                                   {
+                                       "value":  "8px",
+                                       "id":  "gutter-sm",
+                                       "name":  "gutter-sm"
+                                   },
+                                   {
+                                       "value":  "32px",
+                                       "name":  "gutter-xl",
+                                       "id":  "gutter-xl"
+                                   },
+                                   {
+                                       "id":  "gutter-xs",
+                                       "value":  "4px",
+                                       "name":  "gutter-xs"
+                                   },
+                                   {
+                                       "value":  "24px",
+                                       "id":  "page-margin",
+                                       "name":  "page-margin"
+                                   },
+                                   {
+                                       "id":  "section",
+                                       "value":  "48px",
+                                       "name":  "section"
+                                   }
+                               ],
+                   "type":  [
+                                {
+                                    "weight":  400,
+                                    "letterSpacing":  "0px",
+                                    "name":  "Body LG",
+                                    "family":  "Be Vietnam Pro",
+                                    "size":  "16px",
+                                    "id":  "body-lg",
+                                    "lineHeight":  "24px"
+                                },
+                                {
+                                    "lineHeight":  "22px",
+                                    "weight":  400,
+                                    "size":  "14px",
+                                    "family":  "Be Vietnam Pro",
+                                    "name":  "Body MD",
+                                    "letterSpacing":  "0px",
+                                    "id":  "body-md"
+                                },
+                                {
+                                    "size":  "12px",
+                                    "weight":  400,
+                                    "letterSpacing":  "0.1px",
+                                    "name":  "Body SM",
+                                    "lineHeight":  "18px",
+                                    "id":  "body-sm",
+                                    "family":  "Be Vietnam Pro"
+                                },
+                                {
+                                    "id":  "display-lg",
+                                    "size":  "44px",
+                                    "letterSpacing":  "-0.5px",
+                                    "lineHeight":  "52px",
+                                    "name":  "Display LG",
+                                    "weight":  700,
+                                    "family":  "Plus Jakarta Sans"
+                                },
+                                {
+                                    "weight":  700,
+                                    "name":  "Headline LG",
+                                    "lineHeight":  "40px",
+                                    "letterSpacing":  "-0.25px",
+                                    "size":  "32px",
+                                    "family":  "Plus Jakarta Sans",
+                                    "id":  "headline-lg"
+                                },
+                                {
+                                    "family":  "Plus Jakarta Sans",
+                                    "name":  "Headline MD",
+                                    "weight":  700,
+                                    "size":  "24px",
+                                    "letterSpacing":  "0px",
+                                    "lineHeight":  "32px",
+                                    "id":  "headline-md"
+                                },
+                                {
+                                    "lineHeight":  "28px",
+                                    "family":  "Plus Jakarta Sans",
+                                    "id":  "headline-sm",
+                                    "weight":  600,
+                                    "name":  "Headline SM",
+                                    "letterSpacing":  "0px",
+                                    "size":  "20px"
+                                },
+                                {
+                                    "id":  "label-lg",
+                                    "family":  "Plus Jakarta Sans",
+                                    "lineHeight":  "20px",
+                                    "size":  "14px",
+                                    "weight":  600,
+                                    "name":  "Label LG",
+                                    "letterSpacing":  "0px"
+                                },
+                                {
+                                    "id":  "label-md",
+                                    "size":  "12px",
+                                    "family":  "Plus Jakarta Sans",
+                                    "letterSpacing":  "0.2px",
+                                    "weight":  600,
+                                    "name":  "Label MD",
+                                    "lineHeight":  "16px"
+                                },
+                                {
+                                    "family":  "Plus Jakarta Sans",
+                                    "size":  "12px",
+                                    "id":  "label-sm",
+                                    "lineHeight":  "14px",
+                                    "letterSpacing":  "0.3px",
+                                    "weight":  600,
+                                    "name":  "Label SM"
+                                },
+                                {
+                                    "weight":  400,
+                                    "name":  "Mono MD",
+                                    "letterSpacing":  "0px",
+                                    "id":  "mono-md",
+                                    "lineHeight":  "18px",
+                                    "size":  "13px",
+                                    "family":  "Fragment Mono"
+                                },
+                                {
+                                    "lineHeight":  "26px",
+                                    "letterSpacing":  "0px",
+                                    "weight":  600,
+                                    "name":  "Title LG",
+                                    "size":  "18px",
+                                    "family":  "Plus Jakarta Sans",
+                                    "id":  "title-lg"
+                                },
+                                {
+                                    "lineHeight":  "24px",
+                                    "id":  "title-md",
+                                    "letterSpacing":  "0px",
+                                    "name":  "Title MD",
+                                    "family":  "Plus Jakarta Sans",
+                                    "size":  "16px",
+                                    "weight":  600
+                                }
+                            ],
+                   "colors":  [
+                                  {
+                                      "tones":  [
+                                                    "#F8FAFC",
+                                                    "#0B1120"
+                                                ],
+                                      "value":  "#0B1120",
+                                      "id":  "background",
+                                      "foreground":  "#F1F5F9",
+                                      "role":  "background",
+                                      "name":  "Background"
+                                  },
+                                  {
+                                      "id":  "error",
+                                      "name":  "Error",
+                                      "role":  "error",
+                                      "value":  "#FFB4AB",
+                                      "tones":  [
+                                                    "#BA1A1A",
+                                                    "#FFB4AB"
+                                                ],
+                                      "foreground":  "#690005"
+                                  },
+                                  {
+                                      "value":  "#93000A",
+                                      "tones":  [
+                                                    "#FEE2E2",
+                                                    "#93000A"
+                                                ],
+                                      "foreground":  "#FFDAD6",
+                                      "id":  "error-container",
+                                      "name":  "Error Container",
+                                      "role":  "error-container"
+                                  },
+                                  {
+                                      "role":  "inverse-surface",
+                                      "foreground":  "#0B2545",
+                                      "value":  "#F1F5F9",
+                                      "name":  "Inverse Surface",
+                                      "id":  "inverse-surface",
+                                      "tones":  [
+                                                    "#0B2545",
+                                                    "#F1F5F9"
+                                                ]
+                                  },
+                                  {
+                                      "value":  "#94A3B8",
+                                      "name":  "Outline",
+                                      "id":  "outline",
+                                      "tones":  [
+                                                    "#64748B",
+                                                    "#94A3B8"
+                                                ],
+                                      "role":  "outline"
+                                  },
+                                  {
+                                      "value":  "#334155",
+                                      "name":  "Outline Variant",
+                                      "tones":  [
+                                                    "#E2E8F0",
+                                                    "#334155"
+                                                ],
+                                      "id":  "outline-variant",
+                                      "role":  "outline-variant"
+                                  },
+                                  {
+                                      "foreground":  "#0B2545",
+                                      "value":  "#B1C7F0",
+                                      "name":  "Primary",
+                                      "role":  "primary",
+                                      "id":  "primary",
+                                      "tones":  [
+                                                    "#0B2545",
+                                                    "#B1C7F0"
+                                                ]
+                                  },
+                                  {
+                                      "name":  "Primary Container",
+                                      "value":  "#134074",
+                                      "foreground":  "#D5E3FF",
+                                      "role":  "primary-container",
+                                      "id":  "primary-container"
+                                  },
+                                  {
+                                      "foreground":  "#003060",
+                                      "name":  "Secondary",
+                                      "role":  "secondary",
+                                      "id":  "secondary",
+                                      "tones":  [
+                                                    "#134074",
+                                                    "#A7C8FF"
+                                                ],
+                                      "value":  "#A7C8FF"
+                                  },
+                                  {
+                                      "foreground":  "#D5E3FF",
+                                      "role":  "secondary-container",
+                                      "id":  "secondary-container",
+                                      "name":  "Secondary Container",
+                                      "tones":  [
+                                                    "#D5E3FF",
+                                                    "#1D477C"
+                                                ],
+                                      "value":  "#1D477C"
+                                  },
+                                  {
+                                      "name":  "Surface",
+                                      "foreground":  "#F1F5F9",
+                                      "role":  "surface",
+                                      "tones":  [
+                                                    "#FFFFFF",
+                                                    "#111827"
+                                                ],
+                                      "value":  "#111827",
+                                      "id":  "surface"
+                                  },
+                                  {
+                                      "tones":  [
+                                                    "#F1F5F9",
+                                                    "#1E293B"
+                                                ],
+                                      "value":  "#1E293B",
+                                      "name":  "Surface Container",
+                                      "role":  "surface-container",
+                                      "id":  "surface-container"
+                                  },
+                                  {
+                                      "id":  "surface-container-high",
+                                      "role":  "surface-container-high",
+                                      "name":  "Surface Container High",
+                                      "value":  "#334155",
+                                      "tones":  [
+                                                    "#E2E8F0",
+                                                    "#334155"
+                                                ]
+                                  },
+                                  {
+                                      "tones":  [
+                                                    "#CBD5E1",
+                                                    "#475569"
+                                                ],
+                                      "value":  "#475569",
+                                      "role":  "surface-container-highest",
+                                      "id":  "surface-container-highest",
+                                      "name":  "Surface Container Highest"
+                                  },
+                                  {
+                                      "value":  "#1E293B",
+                                      "name":  "Surface Container Low",
+                                      "tones":  [
+                                                    "#F8FAFC",
+                                                    "#1E293B"
+                                                ],
+                                      "id":  "surface-container-low",
+                                      "role":  "surface-container-low"
+                                  },
+                                  {
+                                      "id":  "surface-container-lowest",
+                                      "value":  "#0B1120",
+                                      "role":  "surface-container-lowest",
+                                      "tones":  [
+                                                    "#FFFFFF",
+                                                    "#0B1120"
+                                                ],
+                                      "name":  "Surface Container Lowest"
+                                  },
+                                  {
+                                      "name":  "Tertiary",
+                                      "id":  "tertiary",
+                                      "role":  "tertiary",
+                                      "value":  "#FFB77D",
+                                      "tones":  [
+                                                    "#B45309",
+                                                    "#FFB77D"
+                                                ],
+                                      "foreground":  "#4D2600"
+                                  },
+                                  {
+                                      "id":  "tertiary-container",
+                                      "value":  "#6E3900",
+                                      "name":  "Tertiary Container",
+                                      "role":  "tertiary-container",
+                                      "tones":  [
+                                                    "#FEF3C7",
+                                                    "#6E3900"
+                                                ],
+                                      "foreground":  "#FFDCC3"
+                                  },
+                                  {
+                                      "value":  "#D97706",
+                                      "id":  "accent-amber",
+                                      "role":  "accent-amber",
+                                      "name":  "Accent Amber"
+                                  },
+                                  {
+                                      "value":  "#FEF3C7",
+                                      "role":  "accent-amber-soft",
+                                      "name":  "Accent Amber Soft",
+                                      "foreground":  "#92400E",
+                                      "id":  "accent-amber-soft"
+                                  },
+                                  {
+                                      "value":  "#E2E8F0",
+                                      "id":  "border-subtle",
+                                      "name":  "Border Subtle",
+                                      "role":  "border-subtle"
+                                  },
+                                  {
+                                      "role":  "deep-navy",
+                                      "id":  "deep-navy",
+                                      "name":  "Deep Navy",
+                                      "value":  "#0B2545"
+                                  },
+                                  {
+                                      "name":  "Royal Blue",
+                                      "role":  "royal-blue",
+                                      "value":  "#134074",
+                                      "id":  "royal-blue"
+                                  },
+                                  {
+                                      "id":  "status-diajukan-bg",
+                                      "value":  "#FEF3C7",
+                                      "role":  "status-diajukan-bg",
+                                      "name":  "Status Diajukan Bg"
+                                  },
+                                  {
+                                      "id":  "status-diajukan-text",
+                                      "role":  "status-diajukan-text",
+                                      "value":  "#92400E",
+                                      "name":  "Status Diajukan Text"
+                                  },
+                                  {
+                                      "name":  "Status Ditolak Bg",
+                                      "value":  "#FEE2E2",
+                                      "id":  "status-ditolak-bg",
+                                      "role":  "status-ditolak-bg"
+                                  },
+                                  {
+                                      "role":  "status-ditolak-text",
+                                      "value":  "#991B1B",
+                                      "id":  "status-ditolak-text",
+                                      "name":  "Status Ditolak Text"
+                                  },
+                                  {
+                                      "role":  "status-draft-bg",
+                                      "value":  "#F1F5F9",
+                                      "name":  "Status Draft Bg",
+                                      "id":  "status-draft-bg"
+                                  },
+                                  {
+                                      "role":  "status-draft-text",
+                                      "name":  "Status Draft Text",
+                                      "id":  "status-draft-text",
+                                      "value":  "#475569"
+                                  },
+                                  {
+                                      "role":  "status-granted-bg",
+                                      "value":  "#DCFCE7",
+                                      "name":  "Status Granted Bg",
+                                      "id":  "status-granted-bg"
+                                  },
+                                  {
+                                      "role":  "status-granted-text",
+                                      "id":  "status-granted-text",
+                                      "value":  "#166534",
+                                      "name":  "Status Granted Text"
+                                  },
+                                  {
+                                      "role":  "status-terdaftar-bg",
+                                      "name":  "Status Terdaftar Bg",
+                                      "value":  "#DBEAFE",
+                                      "id":  "status-terdaftar-bg"
+                                  },
+                                  {
+                                      "role":  "status-terdaftar-text",
+                                      "value":  "#1E40AF",
+                                      "id":  "status-terdaftar-text",
+                                      "name":  "Status Terdaftar Text"
+                                  }
+                              ]
+               }
+}

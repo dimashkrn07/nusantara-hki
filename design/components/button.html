@@ -1,0 +1,75 @@
+<!-- VARIANT: Primary &amp; Accent -->
+<div class="flex flex-wrap items-center gap-4">
+      <div class="flex flex-col items-start gap-1">
+        <span class="text-label-sm text-light-outline">Primary Navy</span>
+        <!-- COMPONENT: button-primary -->
+        <button
+          data-component-id="button-primary"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary disabled:opacity-50 disabled:cursor-not-allowed"
+        >
+          <span data-design-text-token="label-lg">Masuk ke Dashboard</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="text-label-sm text-light-outline">Secondary Outline</span>
+        <!-- COMPONENT: button-secondary -->
+        <button
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          type="button"
+          class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-light-surface text-light-primary border border-border-subtle font-label text-label-lg hover:bg-light-surface-container transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary disabled:opacity-50"
+        >
+          <span data-design-text-token="label-lg">Profil &amp; Layanan HKI</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col items-start gap-1">
+        <span class="text-label-sm text-light-outline">Disabled</span>
+        <!-- COMPONENT: button-primary-disabled -->
+        <button
+          data-component-id="button-primary-disabled"
+          data-component-type="button"
+          data-component-variant="primary"
+          type="button"
+          disabled
+          class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg opacity-50 cursor-not-allowed"
+        >
+          <span data-design-text-token="label-lg">Nonaktif</span>
+        </button>
+      </div>
+    </div>
+
+<!-- VARIANT: Icon -->
+<div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: button-icon -->
+      <button
+        data-component-id="button-icon"
+        data-component-type="button"
+        data-component-variant="icon"
+        type="button"
+        aria-label="Edit inovasi"
+        class="inline-flex items-center justify-center w-9 h-9 rounded-lg border border-border-subtle bg-light-surface text-light-on-surface-variant hover:bg-light-surface-container hover:text-light-primary transition-colors duration-state-change"
+      >
+        <span class="material-symbols-outlined text-lg" aria-hidden="true">edit</span>
+      </button>
+    </div>
+
+<!-- VARIANT: With Icon -->
+<div class="flex flex-wrap items-center gap-4">
+      <!-- COMPONENT: button-with-icon -->
+      <button
+        data-component-id="button-with-icon"
+        data-component-type="button"
+        data-component-variant="with-icon"
+        type="button"
+        class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-secondary transition-colors duration-state-change"
+      >
+        <span class="material-symbols-outlined text-lg" aria-hidden="true">add</span>
+        <span data-design-text-token="label-lg">Tambah Inovasi</span>
+      </button>
+    </div>
