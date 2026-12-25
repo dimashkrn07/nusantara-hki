@@ -65,7 +65,12 @@
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                 <div class="lg:col-span-4">
                     <div class="mx-auto max-w-xs lg:max-w-sm rounded-xl overflow-hidden border border-border-subtle shadow-sm">
-                        <x-visual-placeholder variant="portrait" :alt="$profile['leader_name']" aspect="aspect-[4/5]" />
+                        <img
+                            src="{{ asset('images/pimpinan.jpg') }}"
+                            alt="{{ $profile['leader_name'] }}"
+                            class="aspect-[4/5] w-full rounded object-cover object-top"
+                            loading="lazy"
+                        />
                     </div>
                 </div>
                 <div class="lg:col-span-8 min-w-0">

@@ -21,6 +21,10 @@
       "dest": "/robots.txt"
     },
     {
+      "src": "/images/(.*)",
+      "dest": "/images/$1"
+    },
+    {
       "src": "/(.*)",
       "dest": "/api/index.php"
     }
