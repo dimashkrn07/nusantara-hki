@@ -1,0 +1,206 @@
+{
+  "version": 1,
+  "style": {
+    "file": "assets/fonts-C26ps6WF.css",
+    "familyStyles": {
+      "plus-jakarta-sans": "@font-face {\n  font-family: \"Plus Jakarta Sans\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"/build/assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2\") format(\"woff2\"),\n    url(\"/build/assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Plus Jakarta Sans\";\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(\"/build/assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2\") format(\"woff2\"),\n    url(\"/build/assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Plus Jakarta Sans\";\n  font-style: normal;\n  font-weight: 700;\n  font-display: swap;\n  src: url(\"/build/assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2\") format(\"woff2\"),\n    url(\"/build/assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n.font-plus-jakarta-sans {\n  font-family: var(--font-plus-jakarta-sans);\n}",
+      "be-vietnam-pro": "@font-face {\n  font-family: \"Be Vietnam Pro\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"/build/assets/be-vietnam-pro-400-normal-PpnXBOrz.woff2\") format(\"woff2\"),\n    url(\"/build/assets/be-vietnam-pro-400-normal-bXgqVju9.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Be Vietnam Pro\";\n  font-style: normal;\n  font-weight: 500;\n  font-display: swap;\n  src: url(\"/build/assets/be-vietnam-pro-500-normal-B6LVzGNe.woff2\") format(\"woff2\"),\n    url(\"/build/assets/be-vietnam-pro-500-normal-BJkVuMHw.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n@font-face {\n  font-family: \"Be Vietnam Pro\";\n  font-style: normal;\n  font-weight: 600;\n  font-display: swap;\n  src: url(\"/build/assets/be-vietnam-pro-600-normal-BZDkUTrt.woff2\") format(\"woff2\"),\n    url(\"/build/assets/be-vietnam-pro-600-normal-5IO4e7bK.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n.font-be-vietnam-pro {\n  font-family: var(--font-be-vietnam-pro);\n}",
+      "fragment-mono": "@font-face {\n  font-family: \"Fragment Mono\";\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(\"/build/assets/fragment-mono-400-normal-yxdJ5AmL.woff2\") format(\"woff2\"),\n    url(\"/build/assets/fragment-mono-400-normal-BYwT3kSJ.woff\") format(\"woff\");\n  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;\n}\n\n.font-fragment-mono {\n  font-family: var(--font-fragment-mono);\n}"
+    },
+    "variables": {
+      "plus-jakarta-sans": "--font-plus-jakarta-sans: \"Plus Jakarta Sans\";",
+      "be-vietnam-pro": "--font-be-vietnam-pro: \"Be Vietnam Pro\";",
+      "fragment-mono": "--font-fragment-mono: \"Fragment Mono\";"
+    }
+  },
+  "preloads": [
+    {
+      "alias": "plus-jakarta-sans",
+      "family": "Plus Jakarta Sans",
+      "weight": 500,
+      "style": "normal",
+      "file": "assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "plus-jakarta-sans",
+      "family": "Plus Jakarta Sans",
+      "weight": 600,
+      "style": "normal",
+      "file": "assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "plus-jakarta-sans",
+      "family": "Plus Jakarta Sans",
+      "weight": 700,
+      "style": "normal",
+      "file": "assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "be-vietnam-pro",
+      "family": "Be Vietnam Pro",
+      "weight": 400,
+      "style": "normal",
+      "file": "assets/be-vietnam-pro-400-normal-PpnXBOrz.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "be-vietnam-pro",
+      "family": "Be Vietnam Pro",
+      "weight": 500,
+      "style": "normal",
+      "file": "assets/be-vietnam-pro-500-normal-B6LVzGNe.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "be-vietnam-pro",
+      "family": "Be Vietnam Pro",
+      "weight": 600,
+      "style": "normal",
+      "file": "assets/be-vietnam-pro-600-normal-BZDkUTrt.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    },
+    {
+      "alias": "fragment-mono",
+      "family": "Fragment Mono",
+      "weight": 400,
+      "style": "normal",
+      "file": "assets/fragment-mono-400-normal-yxdJ5AmL.woff2",
+      "as": "font",
+      "type": "font/woff2",
+      "crossorigin": "anonymous"
+    }
+  ],
+  "families": {
+    "plus-jakarta-sans": {
+      "family": "Plus Jakarta Sans",
+      "variable": "--font-plus-jakarta-sans",
+      "variants": {
+        "500:normal": {
+          "files": [
+            {
+              "file": "assets/plus-jakarta-sans-500-normal-Bf-nb4oT.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/plus-jakarta-sans-500-normal-DYtqi0QS.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        },
+        "600:normal": {
+          "files": [
+            {
+              "file": "assets/plus-jakarta-sans-600-normal-DLTa1BUW.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/plus-jakarta-sans-600-normal-BR_Ojra4.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        },
+        "700:normal": {
+          "files": [
+            {
+              "file": "assets/plus-jakarta-sans-700-normal-CfpNZvy6.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/plus-jakarta-sans-700-normal-DqEcQeE5.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        }
+      }
+    },
+    "be-vietnam-pro": {
+      "family": "Be Vietnam Pro",
+      "variable": "--font-be-vietnam-pro",
+      "variants": {
+        "400:normal": {
+          "files": [
+            {
+              "file": "assets/be-vietnam-pro-400-normal-PpnXBOrz.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/be-vietnam-pro-400-normal-bXgqVju9.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        },
+        "500:normal": {
+          "files": [
+            {
+              "file": "assets/be-vietnam-pro-500-normal-B6LVzGNe.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/be-vietnam-pro-500-normal-BJkVuMHw.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        },
+        "600:normal": {
+          "files": [
+            {
+              "file": "assets/be-vietnam-pro-600-normal-BZDkUTrt.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/be-vietnam-pro-600-normal-5IO4e7bK.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        }
+      }
+    },
+    "fragment-mono": {
+      "family": "Fragment Mono",
+      "variable": "--font-fragment-mono",
+      "variants": {
+        "400:normal": {
+          "files": [
+            {
+              "file": "assets/fragment-mono-400-normal-yxdJ5AmL.woff2",
+              "format": "woff2",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            },
+            {
+              "file": "assets/fragment-mono-400-normal-BYwT3kSJ.woff",
+              "format": "woff",
+              "unicodeRange": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
